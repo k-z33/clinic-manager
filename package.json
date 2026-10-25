@@ -1,0 +1,19 @@
+{
+  "name": "clinic-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clinic Manager - queue, billing, pharma reps (Firebase + Capacitor Android)",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "serve": "npx http-server www -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "firebase": "10.14.1",
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "com.clinicmanager.app",
+  "appName": "Clinic Manager",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
